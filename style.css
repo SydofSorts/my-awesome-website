@@ -2,7 +2,11 @@
 
 body{
     background-image: url('gupp-fish.gif'), url('sparklyocean.gif');
-    cursor: url('fih.png') 16 16, auto;
+    cursor: url('puffer-small.png') 16 16, auto; 
+}
+
+a{
+  cursor: url('puffer-big.png'), pointer;
 }
 
 h1{
