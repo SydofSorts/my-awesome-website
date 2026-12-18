@@ -2,6 +2,7 @@
 
 body{
     background-image: url('gupp-fish.gif'), url('sparklyocean.gif');
+    cursor: url('fih.png') 16 16, auto;
 }
 
 h1{
