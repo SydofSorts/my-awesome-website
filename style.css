@@ -1,0 +1,17 @@
+
+
+body{
+    background-image: url('gupp-fish.gif'), url('sparklyocean.gif');
+}
+
+h1{
+    text-align: center;
+}
+
+h3{
+    text-align: center;
+}
+
+img{
+    width: 300px;
+}
